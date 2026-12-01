@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div id="intro" aria-label="entrar"><div class="glass"></div><div class="ilogo">mnu.</div><div class="ihint m">entrar ↓</div></div>
 <header class="m">
  <a href="#proyectos">mnu.</a>
  <nav><a href="#proyectos">proyectos</a><a href="#sobre">sobre mí</a><a href="#contacto">contacto</a></nav>
@@ -56,7 +57,9 @@
   <div class="bar m rule"><span class="l" id="pcode2"></span><a class="u" href="#proyecto" id="nextp">siguiente →</a></div>
  </div>
  <figure class="hero">
-  <div class="ph" id="main"></div>
+  <div class="hw"><div class="ph" id="main"></div><div id="lens"></div>
+   <button class="cv hv l" id="hprev" aria-label="anterior"><i style="transform:rotate(-45deg)"></i></button>
+   <button class="cv hv r" id="hnext" aria-label="siguiente"><i style="transform:rotate(135deg)"></i></button></div>
   <figcaption class="m" style="display:flex;justify-content:space-between;padding-top:6px"><span id="mcap"></span><span class="l" id="mnum"></span></figcaption>
  </figure>
 </section>
