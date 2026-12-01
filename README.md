@@ -9,7 +9,9 @@ Identitat personal, 2026-27.
 portfolio/
 ├── index.html      → estructura de la web (proyectos, proyecto, sobre mí, contacto)
 ├── css/style.css   → estilos (tipografía, retícula, colores)
-├── js/main.js      → interacciones y lista de proyectos
+├── js/data.js      → datos de cada proyecto (textos, ficha, imágenes)
+├── js/main.js      → interacciones
+├── contenido/      → textos de cada proyecto (copia de trabajo)
 ├── img/            → imágenes de los proyectos
 └── .nojekyll       → para que GitHub Pages sirva los archivos tal cual
 ```
@@ -24,10 +26,10 @@ portfolio/
 
 ## Cómo editar
 
-- **Lista de proyectos:** en `js/main.js`, el array `P` (tipología, lugar, año de cada proyecto).
+- **Lista de proyectos, textos e imágenes:** en `js/data.js`, el array `PR` (un objeto por proyecto; sin imágenes = plantilla gris). Copia de trabajo de cada proyecto en `contenido/mnu-00X_nombre.md`.
 - **Imágenes:** guardarlas en `img/` con este nombre: `mnu-001_01.jpg`, `mnu-001_02.jpg`…
   - Ancho máximo 1600 px, JPG, menos de 300 KB cada una.
-- **Textos:** en `index.html`. Frases cortas, en primera persona.
+- Fotos editadas con IA: el pie lo dice ("foto editada con ia").
 
 ## Publicar (GitHub Pages)
 
@@ -38,6 +40,6 @@ portfolio/
 
 ## Pendiente
 
-- Imágenes reales de los 5 proyectos.
+- Imágenes reales de los proyectos 01, 02, 04 y 05 (03 muku-kai hecho).
 - Sobre mí: año de inicio, idiomas, qué poner de CYPE.
 - Email de contacto.

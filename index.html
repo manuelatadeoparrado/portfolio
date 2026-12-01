@@ -15,7 +15,11 @@
 </header>
 
 <main>
-<section class="page" id="proyectos">
+<section class="page" id="proyectos" style="position:relative">
+ <figure class="show" id="show" aria-label="proyectos">
+  <div class="slides" id="slides"></div>
+  <figcaption class="m" style="display:flex;justify-content:space-between;padding-top:6px"><span id="scap"></span><span class="l" id="snum"></span></figcaption>
+ </figure>
  <div class="col">
   <div class="bar m"><span>01 — proyectos</span><span class="l">05</span></div>
   <div class="row hd m l"><span>nº</span><span>proyecto</span><span class="t3">tipología</span><span class="t4">lugar</span><span class="a">año</span></div>
@@ -26,27 +30,17 @@
 
 <section class="page" id="proyecto">
  <div class="col">
-  <div class="bar m"><a class="u" href="#proyectos">← back</a><span class="l" id="pcode">mnu—001 · 01 / 05</span></div>
-  <div class="rule" style="padding:12px 0 10px;display:flex;justify-content:space-between;align-items:baseline">
-   <h2 class="title">proyecto 01</h2>
-   <span class="m"><u>2025—2026</u> &nbsp; <u>barcelona, es</u></span>
+  <div class="bar m"><a class="u" href="#proyectos">← back</a><span class="l" id="pcode"></span></div>
+  <div class="rule" style="padding:12px 0 10px;display:flex;justify-content:space-between;align-items:baseline;gap:16px">
+   <h2 class="title" id="ptitle"></h2>
+   <span class="m" style="text-align:right"><u id="pyear"></u> &nbsp; <u id="pplace"></u></span>
   </div>
   <div class="two" style="padding-bottom:12px">
    <div>
-    <div class="g m soft" id="ficha">
-     <span class="l">nº</span><span>01</span>
-     <span class="l">proyecto</span><span>proyecto 01</span>
-     <span class="l">tipología</span><span>equipamiento</span>
-     <span class="l">lugar</span><span>barcelona</span>
-     <span class="l">año</span><span>2026</span>
-     <span class="l">estado</span><span>académico</span>
-    </div>
-    <div class="g m soft" style="margin-top:6px">
-     <span class="l">equipo</span><span>en grupo · mi parte</span>
-     <span class="l">herramientas</span><span>autocad, sketchup</span>
-    </div>
+    <div class="g m soft" id="ficha"></div>
+    <div class="g m soft" style="margin-top:6px" id="ficha2"></div>
    </div>
-   <p class="soft" style="margin:0;padding-top:6px;font-size:13px">dos o tres frases cortas sobre el proyecto.</p>
+   <p class="soft" id="pfrase" style="margin:0;padding-top:8px;font-size:15px"></p>
   </div>
   <div class="blk soft"><span class="m l">imágenes</span><div class="thumbs" id="thumbs"></div></div>
   <div class="blk soft"><span class="m l">planos</span><div class="thumbs" id="plans"></div></div>
@@ -59,18 +53,18 @@
   </div>
   <div class="bar m rule" style="margin-top:6px"><span>sobre el proyecto</span></div>
   <div id="acc"></div>
-  <div class="bar m rule"><span class="l">mnu—001</span><a class="u" href="#proyecto" id="nextp" data-i="1">siguiente →</a></div>
+  <div class="bar m rule"><span class="l" id="pcode2"></span><a class="u" href="#proyecto" id="nextp">siguiente →</a></div>
  </div>
  <figure class="hero">
-  <div class="ph" id="main">render</div>
-  <figcaption class="m" style="display:flex;justify-content:space-between;padding-top:6px"><span id="mcap">render</span><span class="l" id="mnum">01 / 06</span></figcaption>
+  <div class="ph" id="main"></div>
+  <figcaption class="m" style="display:flex;justify-content:space-between;padding-top:6px"><span id="mcap"></span><span class="l" id="mnum"></span></figcaption>
  </figure>
 </section>
 
 <section class="page" id="sobre">
  <div class="col">
   <div class="bar m"><span>02 — sobre mí</span></div>
-  <div class="rule" style="display:grid;grid-template-columns:96px minmax(0,1fr);padding-top:8px">
+  <div class="rule" style="display:grid;grid-template-columns:110px minmax(0,1fr);padding-top:10px">
    <div><div class="ph me zoom" id="me">foto</div></div>
    <div class="m">
     <div class="r" style="border-top:0"><span class="l">nombre</span><span>manuela tadeo parrado</span></div>
@@ -100,6 +94,7 @@
 <div id="flo" class="ph">imagen</div>
 <div id="big"><div class="ph" id="bimg"></div><div class="m" style="display:flex;justify-content:space-between;padding:6px 2px 0"><span id="bcap"></span><span id="bn"></span></div></div>
 
+<script src="js/data.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
