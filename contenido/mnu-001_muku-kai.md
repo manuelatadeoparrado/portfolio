@@ -18,18 +18,18 @@ Contenido para la web (plantilla mnu.). Todo sale del dosier y del cartel de la 
 
 ## Texto corto (visible)
 
-Un refugio de madera en la terraza de Elisava. Da sombra, pero sin cerrarte del todo.
+Un refugio de madera en la terraza de Elisava. Da sombra sin cerrarse del todo.
 
 ## sobre el proyecto (acordeón)
 
 **01 · idea**
-Muku es pureza, natural, sin artificios. Kai es encuentro. El encargo era un espacio para al menos cuatro personas, para leer o reunirse, solo o en grupo, en 9 m² y 25 m³ como máximo. Quería que no fuera una barrera, sino un filtro amable entre las personas y la terraza.
+Muku es pureza, natural, sin artificios. Kai es encuentro. El encargo: un espacio para al menos cuatro personas, para leer o reunirse, solo o en grupo, en 9 m² y 25 m³ como máximo. La idea es que no sea una barrera, sino un filtro amable entre las personas y la terraza.
 
 **02 · lugar**
-La terraza de la tercera planta de elisava. Lo orienté para que siempre haya una zona de sombra: el lado que da al sol está más cubierto y el contrario más abierto, para que desde dentro sigas formando parte de la terraza.
+La terraza de la tercera planta de Elisava. Orientado para que siempre haya una zona de sombra: el lado que da al sol está más cubierto y el contrario, más abierto, para que desde dentro se siga formando parte de la terraza.
 
 **03 · proceso**
-Empecé con bocetos, primeros planos y primeras maquetas a 1:20. Me fijé en Shigeru Ban, Kengo Kuma, Sou Fujimoto y Francis Kéré: madera, estructuras ligeras y relación con el exterior. Probé una cúpula geométrica, pero la quité porque era curva y rompía con el resto, que son líneas rectas y barrotes.
+Bocetos, primeros planos y primeras maquetas a 1:20. Referentes: Shigeru Ban, Kengo Kuma, Sou Fujimoto y Francis Kéré, por la madera, las estructuras ligeras y la relación con el exterior. Se probó una cúpula geométrica, pero se descartó: era curva y rompía con el resto, que son líneas rectas y barrotes.
 
 **04 · materialidad** (texto literal de la página "Material" del dosier)
 Madera.
@@ -77,3 +77,8 @@ Ninguna imagen lleva pie de "editada" (decidido por ella el 1 dic).
 - 02 lugar → mnu-001_07.jpg (maqueta 1:50 colocada en la terraza).
 - 03 proceso → barra con los 5 esbozos del dosier (págs. 30–34): mnu-001_boceto_01…05.jpg. Al pasar el ratón se amplían.
 - Pase de la home: 01, 02, 08, 03 (solo fotos de estudio).
+
+## Cambios 1 dic (noche)
+- Textos sin primera persona. Ninguna mención a IA en la web.
+- Materialidad sin imagen (solo texto).
+- Planos a 3200 px desde el PDF vectorial (para la lupa).

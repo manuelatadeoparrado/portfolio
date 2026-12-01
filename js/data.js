@@ -1,3 +1,4 @@
+// DATA START
 // datos de cada proyecto · imágenes en img/mnu-00X_NN.jpg
 const PR=[
  {n:'muku-kai',tipo:'refugio',lugar:'barcelona',sitio:'terraza elisava, barcelona',anio:'2024-25',estado:'académico · maquetas 1:50 y 1:20',equipo:'individual',herr:'autocad, maquetas a mano',
@@ -18,3 +19,4 @@ const PR=[
  {n:'proyecto 03',tipo:'equipamiento',lugar:'barcelona',anio:'2025-26'},
  {n:'proyecto 04',tipo:'experimentación',lugar:'—',anio:'2025-26'},
  {n:'proyecto 05',tipo:'detalle',lugar:'—',anio:'2025-26'}];
+// DATA END
