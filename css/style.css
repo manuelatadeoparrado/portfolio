@@ -95,5 +95,6 @@ header nav a:hover,a.u:hover{text-decoration:underline;text-underline-offset:3px
 @keyframes sheen{0%{background-position:100% 0}60%,100%{background-position:0 0}}
 #intro.out .glass{-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0);background:rgba(255,255,255,0)}
 #intro.out{opacity:0;pointer-events:none}
+#intro{animation:introAuto .9s ease 3.6s forwards}@keyframes introAuto{to{opacity:0;visibility:hidden;pointer-events:none}}
 #intro.out .ilogo{transform:translate(var(--tx),var(--ty)) scale(.08)!important}
 @media(prefers-reduced-motion:reduce){#intro .ilogo{animation:none}}
