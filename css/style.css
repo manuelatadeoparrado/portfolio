@@ -3,7 +3,7 @@
    PICTURE: miniaturas pequeñas; la ampliación aparece arriba a la derecha, en el hueco
    COLOUR and TYPE: blanco y negro; Inter Tight 14px + Geist Mono 11px
    LAYOUT: columna fija de 560px pegada abajo a la izquierda en cada pantalla */
-:root{color-scheme:light;--bg:#fff;--ink:#111;--mut:#8a8a8a;--ph:#e8e8e5;--ph2:#dfdfdb;--soft:#dddddA;--m:clamp(16px,2.2vw,32px);--w:clamp(560px,46vw,760px)}
+:root{--ld:#f3f3f1;color-scheme:light;--bg:#fff;--ink:#111;--mut:#8a8a8a;--ph:#e8e8e5;--ph2:#dfdfdb;--soft:#dddddA;--m:clamp(16px,2.2vw,32px);--w:clamp(560px,46vw,760px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 'Inter Tight',system-ui,sans-serif;overflow-x:clip}
@@ -46,6 +46,7 @@ header nav a:hover,a.u:hover{text-decoration:underline;text-underline-offset:3px
 .zoom{cursor:zoom-in}
 #flo{position:fixed;pointer-events:none;width:170px;aspect-ratio:4/3;z-index:30;border:.5px solid var(--ink);opacity:0;transition:opacity .2s}
 #flo.on{opacity:1}
+.ph.rv{opacity:0;transition:opacity 1.3s ease}.ph.rv.vis{opacity:1}
 #big{position:fixed;top:72px;right:var(--m);width:min(460px,32vw,calc(100vw - var(--w) - 6*var(--m)));background:#fff;border:.5px solid var(--ink);padding:6px;z-index:30;opacity:0;transform:scale(.98);transform-origin:top right;transition:opacity .25s,transform .25s;pointer-events:none}
 #big.on{opacity:1;transform:none}
 #big .ph{aspect-ratio:4/3;font-size:11px}
