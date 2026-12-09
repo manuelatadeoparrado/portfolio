@@ -44,9 +44,9 @@ header nav a:hover,a.u:hover{text-decoration:underline;text-underline-offset:3px
 .mini{display:flex;gap:6px}
 .mini .ph{width:74px;aspect-ratio:4/3}
 .zoom{cursor:zoom-in}
-#flo{position:fixed;pointer-events:none;width:170px;aspect-ratio:4/3;z-index:30;border:.5px solid var(--ink);opacity:0;transition:opacity .2s}
+#flo{position:fixed;pointer-events:none;width:170px;aspect-ratio:4/3;z-index:30;border:0;opacity:0;transition:opacity .2s}
 #flo.on{opacity:1}
-.ph.rv{opacity:0;transition:opacity 1.3s ease}.ph.rv.vis{opacity:1}
+.ph.rv{opacity:1;transition:none}.ph.rv.vis{opacity:1}
 #big{position:fixed;top:72px;right:var(--m);width:min(460px,32vw,calc(100vw - var(--w) - 6*var(--m)));background:#fff;border:.5px solid var(--ink);padding:6px;z-index:30;opacity:0;transform:scale(.98);transform-origin:top right;transition:opacity .25s,transform .25s;pointer-events:none}
 #big.on{opacity:1;transform:none}
 #big .ph{aspect-ratio:4/3;font-size:11px}
@@ -117,4 +117,7 @@ header nav a:hover,a.u:hover{text-decoration:underline;text-underline-offset:3px
 #lb .lbv{position:relative}.lbs{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:96px;display:flex;align-items:center;justify-content:center;background:none;border:0;cursor:pointer;z-index:2}#lbsp{left:0}#lbsn{right:0}.lbs i{display:block;width:16px;height:16px;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}.lbs:hover i{border-width:1.5px}@media(max-width:700px){.lbs{width:40px;height:72px}.lbs i{width:12px;height:12px}}
 
 /* imagen al pasar por la lista: la caja toma la proporción de la foto; línea fina pegada a la foto */
-#flo{border:.5px solid var(--ink)!important;background-color:transparent!important}
+#flo{border:0!important;background-color:transparent!important}
+
+#rc{display:flex;flex-direction:column;align-items:flex-end;gap:6px;pointer-events:auto}#lang{display:inline-flex;gap:10px;margin-left:0}#lang button{-webkit-appearance:none;appearance:none;background:none;border:0;border-radius:0;box-shadow:none;padding:0;margin:0;font:inherit;letter-spacing:inherit;color:var(--mut,#999);text-transform:uppercase;cursor:pointer}#lang button.on{color:inherit}#lang button:hover{color:inherit}
+@media(max-width:600px){#clk{display:none}nav a,nav .dd>a{white-space:nowrap}#lang{gap:8px;margin-left:0}}
