@@ -1,7 +1,7 @@
 // DATA START
 // datos de cada proyecto · imágenes en img/mnu-00X_NN.jpg
 const PR=[
- {n:'Muku-kai',tipo:'refugio',lugar:'barcelona',sitio:'terraza elisava, barcelona',anio:'2024-25',estado:'académico · maquetas 1:50 y 1:20',equipo:'individual',herr:'autocad, maquetas a mano',
+ {n:'Muku-kai',tipo:'refugio',lugar:'Barcelona',sitio:'terraza Elisava, Barcelona',anio:'2024-25',estado:'académico · maquetas 1:50 y 1:20',equipo:'individual',herr:'autocad, maquetas a mano',
   frase:'Un refugio de madera en la terraza de Elisava. Da sombra sin cerrarse del todo.',
   slide:'mnu-001/n/mnu-001_render_01.jpg',
   slides:['mnu-001/n/mnu-001_render_01.jpg','mnu-001/n/mnu-001_01.jpg','mnu-001/n/mnu-001_02.jpg','mnu-001/n/mnu-001_08.jpg','mnu-001/n/mnu-001_03.jpg'],
@@ -15,7 +15,7 @@ const PR=[
    ['lugar','La terraza de la tercera planta de Elisava. Orientado para que siempre haya una zona de sombra: el lado que da al sol está más cubierto y el contrario, más abierto, para que desde dentro se siga formando parte de la terraza.'],
    ['proceso','Bocetos, primeros planos y primeras maquetas a 1:20. Referentes: Shigeru Ban, Kengo Kuma, Sou Fujimoto y Francis Kéré, por la madera, las estructuras ligeras y la relación con el exterior. Se probó una cúpula geométrica, pero se descartó: era curva y rompía con el resto, que son líneas rectas y barrotes.'],
    ['materialidad','Madera.\n\nLa estructura está construida íntegramente en madera, un material elegido por su capacidad para generar una atmósfera cálida, natural y acogedora.\n\nSu textura, su color y su presencia aportan calidad espacial y hacen que el conjunto se integre de forma amable en un entorno exterior como la terraza de la universidad. Además, la madera permite trabajar con una estructura ligera pero resistente, y refuerza la idea de refugio cercano y humano.\n\nLa elección responde tanto a criterios funcionales como a una afinidad personal con el material, que transmite cercanía, sencillez y calidez.']]},
- {n:'Escuela de arte',tipo:'escuela de arte y experimentación',lugar:'barcelona',sitio:'fabra i coats, sant andreu',anio:'2025-26',estado:'académico · maquetas 1:100 y 1:50',equipo:'en grupo · ana gahete, lucía vargas, ada falomir',herr:'sketchup, maquetas',
+ {n:'Escuela de arte',tipo:'escuela de arte y experimentación',lugar:'Barcelona',sitio:'Fabra i Coats, Sant Andreu',anio:'2025-26',estado:'académico · maquetas 1:100 y 1:50',equipo:'en grupo · Ana Gahete, Lucía Vargas, Ada Falomir',herr:'sketchup, maquetas',
   frase:'Una escuela de arte dentro de la antigua fábrica Fabra i Coats, en Sant Andreu. Sin aulas cerradas: talleres abiertos, cortinas de color y una sala de exposiciones en el centro, abierta al barrio.',
   slide:'mnu-002/n/mnu-002_m01.jpg',
   slides:['mnu-002/n/mnu-002_m01.jpg','mnu-002/n/mnu-002_r11.jpg','mnu-002/n/mnu-002_m03.jpg','mnu-002/n/mnu-002_r13.jpg','mnu-002/n/mnu-002_m02.jpg'],
@@ -40,7 +40,7 @@ const PR=[
   maq:[],
   secImg:[['mnu-003/n/mnu-003_04.jpg','muro'],['mnu-003/n/mnu-003_06.jpg','detalle'],['mnu-003/n/mnu-003_08.jpg','luz']],
   sec:[['idea','Explorar la materia desde la percepción y la luz. Una envolvente hecha con la repetición de un mismo objeto, la chapa, hasta formar un tejido continuo. El apilamiento no sigue ningún ritmo: orden desde el desorden.'],['proceso','Las chapas se apilan a rompejuntas, como ladrillos, y dejan pasar la luz por las rendijas. Se abren vacíos más grandes y el muro se curva en «S». La curva no es estructural: aligera un material rojizo y pesado y rompe el plano.'],['materialidad','Chapas recicladas. Huecos, relieve y reflejo metálico: el muro filtra, brilla y vibra con la luz. Deja de ser un límite opaco y pasa a ser una superficie activa.']]},
- {n:'Caseta nº16',tipo:'vivienda y bazar',lugar:'garraf',sitio:'casetas del garraf',anio:'2025-26',estado:'académico · maqueta',equipo:'en pareja · ada falomir',herr:'autocad, maqueta',
+ {n:'Caseta nº16',tipo:'vivienda y bazar',lugar:'Garraf',sitio:'casetas del Garraf',anio:'2025-26',estado:'académico · maqueta',equipo:'en pareja · Ada Falomir',herr:'autocad, maqueta',
   frase:'Una caseta de la playa del Garraf convertida en casa para dos y bazar en planta baja.',
   slide:'mnu-004/n/mnu-004_01.jpg',
   slides:['mnu-004/n/mnu-004_01.jpg','mnu-004/n/mnu-004_02.jpg','mnu-004/n/mnu-004_03.jpg','mnu-004/n/mnu-004_04.jpg'],
@@ -59,8 +59,18 @@ const PR=[
   img:[['mnu-005/n/mnu-005_01.jpg','perspectiva'],['mnu-005/n/mnu-005_boceto_01.jpg','levantamiento a mano']],
   planos:[['mnu-005/n/mnu-005_plano_01.jpg','estado actual · planta y secciones · 1:50'],['mnu-005/n/mnu-005_plano_02.jpg','propuesta · planta y secciones · 1:50']],
   maq:[],
-  ren:[['mnu-005/n/mnu-005_r05.jpg','render'],['mnu-005/n/mnu-005_r06.jpg','render'],['mnu-005/n/mnu-005_r01.jpg','render'],['mnu-005/n/mnu-005_r03.jpg','render'],['mnu-005/n/mnu-005_r02.jpg','render'],['mnu-005/n/mnu-005_r04.jpg','render']],
+  ren:[['mnu-005/n/mnu-005_r05.jpg','render'],['mnu-005/n/mnu-005_r01.jpg','render'],['mnu-005/n/mnu-005_r03.jpg','render'],['mnu-005/n/mnu-005_r02.jpg','render'],['mnu-005/n/mnu-005_r04.jpg','render'],['mnu-005/n/mnu-005_r07.jpg','render · ia'],['mnu-005/n/mnu-005_r08.jpg','render · ia'],['mnu-005/n/mnu-005_r09.jpg','render · ia'],['mnu-005/n/mnu-005_r10.jpg','render · ia'],['mnu-005/n/mnu-005_r06.jpg','render']],
   secImg:[['mnu-005/n/mnu-005_01.jpg','perspectiva'],null,false],
   secBar:[null,[['mnu-005/n/mnu-005_boceto_01.jpg','levantamiento a mano'],['mnu-005/n/mnu-005_plano_01.jpg','estado actual · planta y secciones · 1:50'],['mnu-005/n/mnu-005_plano_02.jpg','propuesta · planta y secciones · 1:50']],null],
-  sec:[['idea','Un refugio para escribir y leer. Inspirado en Luis Barragán: luz, color y materiales nobles para una atmósfera cálida y tranquila.'],['proceso','Primero, el levantamiento a mano de la habitación: planta y cuatro secciones. Después, los planos en AutoCAD. Dos zonas: escritorio para trabajar y un sillón con mesa auxiliar para leer.'],['materialidad','Madera en el suelo y el mobiliario, textiles de fibras naturales y colores terrosos: ocre, rojo quemado y amarillo mostaza. Un gran ventanal con cortinas ligeras y, por la noche, luz cálida.']]}];
+  sec:[['idea','Un refugio para escribir y leer. Inspirado en Luis Barragán: luz, color y materiales nobles para una atmósfera cálida y tranquila.'],['proceso','Primero, el levantamiento a mano de la habitación: planta y cuatro secciones. Después, los planos en AutoCAD. Dos zonas: escritorio para trabajar y un sillón con mesa auxiliar para leer.'],['materialidad','Madera en el suelo y el mobiliario, textiles de fibras naturales y colores terrosos: ocre, rojo quemado y amarillo mostaza. Un gran ventanal con cortinas ligeras y, por la noche, luz cálida.']]},
+ {n:'Yano House',tipo:'análisis de un referente',lugar:'Japón',sitio:'Kawasaki, Japón',anio:'2025-26',estado:'académico · axonometrías 1:100',equipo:'en grupo · Ada Falomir, Lucía Vargas, Ana Gahete',herr:'autocad',
+  frase:'Dibujamos en grupo la Yano House de Arata Isozaki para entender su geometría curva por dentro. La del interior es la mía.',
+  slide:'mnu-006/n/mnu-006_axo_propia.jpg',
+  slides:['mnu-006/n/mnu-006_axo_propia.jpg','mnu-006/n/mnu-006_axo_grupo.jpg'],
+  hero:['mnu-006/n/mnu-006_axo_propia.jpg','axonometría'],
+  img:[],
+  planos:[['mnu-006/n/mnu-006_axo_propia.jpg','la mía'],['mnu-006/n/mnu-006_axo_grupo.jpg','del resto del grupo']],
+  maq:[],
+  secImg:[['mnu-006/n/mnu-006_axo_grupo.jpg','axonometrías del grupo'],null,null],
+  sec:[['idea','Análisis en grupo de la Yano House (1973-75) de Arata Isozaki, en Kawasaki: "la casa dentro de la casa". Dos volúmenes abovedados semicirculares y enfrentados, que se cruzan generando un flujo continuo. En la cúpula superior: dormitorio, baño y estudio. En el muro curvado: comedor y sala de estar. En planta baja: cocina y almacenaje.'],['proceso','Entre las cuatro dibujamos sus axonometrías en AutoCAD a 1:100, repartiéndonos una vista cada una. La mía es la del interior, con la planta y los huecos.'],['materialidad','Hormigón armado y acabados sencillos que dejan hablar a la geometría. Los grandes huecos generan un juego de luz y sombra constante, y la casa se adapta al terreno inclinado para fundirse con el paisaje. Isozaki, Premio Pritzker 2019, exploraba así nuevas tipologías residenciales en los años 70.']]}];
 // DATA END

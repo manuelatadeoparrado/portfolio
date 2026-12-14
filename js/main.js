@@ -60,7 +60,7 @@ function build(i){const p=PR[i],root=TPL.cloneNode(true);root.id='p'+pad(i);HOST
  const $=id=>root.querySelector('[data-id="'+id+'"]');
  const V={root,i,$,GAL:[],gi:0,ZOOM:false,SHOWN:0,k:0,main:$('main'),mcap:$('mcap'),mnum:$('mnum'),tr:$('tr'),cn:$('cn')};VIEWS[i]=V;
  $('ptitle').textContent=p.n;
- $('pcode').textContent=code(i)+' · '+pad(i)+' / 0'+PR.length;
+ $('pcode').textContent=pad(i)+' / 0'+PR.length;
  $('pcode2').textContent=code(i);
  $('pyear').textContent=p.anio;$('pplace').textContent=p.sitio||p.lugar;
  const F=[['nº',pad(i)],['proyecto',p.n],['tipología',p.tipo],['lugar',p.sitio||p.lugar],['año',p.anio],['estado',p.estado||'académico']],F2=[['equipo',p.equipo||'—'],['herramientas',p.herr||'—']];
