@@ -119,5 +119,5 @@ if(ddm){ddm.innerHTML=PR.map(()=>'<a href="#proyecto"><span></span><span></span>
   const go=()=>{if(done)return;done=true;try{sessionStorage.setItem('mnu-intro','1')}catch(e){}
    const h=document.querySelector('header a'),hr=h.getBoundingClientRect(),lr=logo.getBoundingClientRect();
    intro.style.setProperty('--tx',(hr.left+hr.width/2-(lr.left+lr.width/2))+'px');intro.style.setProperty('--ty',(hr.top+hr.height/2-(lr.top+lr.height/2))+'px');
-   intro.classList.add('out');setTimeout(()=>intro.remove(),1500)};
-  intro.addEventListener('click',go);addEventListener('wheel',go,{once:true});addEventListener('keydown',go,{once:true});addEventListener('touchstart',go,{once:true});setTimeout(go,3200)}}
+   intro.classList.add('out');setTimeout(()=>intro.remove(),700)};
+  intro.addEventListener('click',go);addEventListener('wheel',go,{once:true});addEventListener('keydown',go,{once:true});addEventListener('touchstart',go,{once:true});setTimeout(go,1200)}}
