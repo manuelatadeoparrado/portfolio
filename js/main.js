@@ -18,7 +18,7 @@ function zoomable(el,src,label,cap,count){el.classList.add('zoom');el.addEventLi
 
 const list=document.getElementById('list');
 list.innerHTML=PR.map((p,i)=>`<div class="row" data-i="${i}"><span class="m">${pad(i)}</span><span class="nm"></span><span class="m t3"></span><span class="m t4"></span><span class="m a"></span></div>`).join('');
-list.querySelectorAll('.row').forEach((r,i)=>{const p=PR[i],c=r.children;c[1].textContent=p.n;c[2].textContent=p.tipo;c[3].textContent=p.lugar;c[4].textContent=p.anio;
+list.querySelectorAll('.row').forEach((r,i)=>{const p=PR[i],c=r.children;c[1].textContent=p.n;c[2].textContent=p.tipo;c[3].textContent=p.lugar;c[3].classList.add('cap');c[4].textContent=p.anio;
  r.addEventListener('mouseenter',()=>{const fs=p.slide||(p.img&&p.img[0]&&p.img[0][0]);paint(flo,fs,'imagen',1);if(fs){const q=new Image();q.onload=()=>{flo.style.aspectRatio=q.naturalWidth+'/'+q.naturalHeight};q.src=sm(fs)}else flo.style.aspectRatio='';flo.classList.add('on');spaused=true;showSlide(i)});
  r.addEventListener('mouseleave',()=>{flo.classList.remove('on');spaused=false;if(loop.length)showSlideAt(loop[pos]);startShow()});
  r.addEventListener('click',()=>{flo.classList.remove('on');goProject(i)})});
@@ -71,14 +71,14 @@ function build(i){const p=PR[i],root=TPL.cloneNode(true);root.id='p'+pad(i);HOST
  const pl=p.planos||ph(6),mq=p.maq||ph(10);strip($('plans'),pl,'plano');strip(V.tr,mq,'maqueta');$('plans').closest('.blk').style.display=pl.length?'':'none';V.tr.closest('.blk').style.display=mq.length?'':'none';
  const rn=p.ren||null;$('renblk').style.display=rn?'':'none';if(rn)strip($('rens'),rn,'render');
  [['thumbs',imgs],['plans',pl],['tr',mq],['rens',rn||[]]].forEach(([id,L])=>$(id).querySelectorAll('.ph').forEach((t,j)=>{t.style.cursor='pointer';t.style.outlineOffset='-1px';t.addEventListener('click',()=>show(V,L,j,id))}));
- const noImg=p.img&&!p.img.length;$('thumbs').closest('.blk').style.display=noImg?'none':'';if(noImg&&rn)show(V,rn,0,'rens');else show(V,imgs,0,'thumbs');
+ const noImg=p.img&&!p.img.length;$('thumbs').closest('.blk').style.display=noImg?'none':'';if(noImg&&rn)show(V,rn,0,'rens');else if(noImg&&pl.length)show(V,pl,0,'plans');else show(V,imgs.length?imgs:ph(1),0,'thumbs');
  const acc=$('acc'),secs=p.sec||SEC.map(t=>[t,'texto sobre '+t+'.']),X=j=>acc.querySelector('[data-x="'+j+'"]');
  acc.innerHTML=secs.map((s,j)=>{const bar=p.secBar&&p.secBar[j],noimg=p.secImg&&p.secImg[j]===false;return `<div class="sb" data-i="${j}"><span class="m">${pad(j)}</span><span></span><span class="m pl" style="text-align:right">+</span></div><div class="tx" data-x="${j}"><div><div class="in"${bar||noimg?' style="grid-template-columns:44px minmax(0,1fr)"':''}><span></span><div><div class="txt"></div>${bar?'<div class="sbar"></div>':''}</div>${bar||noimg?'':'<div class="ph" style="aspect-ratio:4/3"></div>'}</div></div></div>`}).join('');
  acc.querySelectorAll('.sb').forEach((b,j)=>{b.children[1].textContent=secs[j][0];
   const tbox=X(j).querySelector('.txt');secs[j][1].split('\n\n').forEach(t=>{const e=document.createElement('p');e.textContent=t;tbox.appendChild(e)});
   const bar=p.secBar&&p.secBar[j];
   if(bar){const sb=X(j).querySelector('.sbar');sb.innerHTML=bar.map(()=>'<div class="ph"></div>').join('');sb.querySelectorAll('.ph').forEach((t,k2)=>{t.classList.add('rv');paint(t,bar[k2][0],'',1);zoomable(t,bar[k2][0],bar[k2][1],bar[k2][1],pad(k2)+' / '+pad(bar.length-1));t.style.cursor='zoom-in';t.addEventListener('click',()=>{hideBig();lbList(bar,k2)})})}
-  else if(!(p.secImg&&p.secImg[j]===false)){const sim=X(j).querySelector('.ph'),si2=(p.secImg&&p.secImg[j])||imgs[j%imgs.length];if(si2[0])sim.classList.add('rv');paint(sim,si2[0],'imagen');if(!si2[0])sim.style.background='var(--ph)';else{sim.style.cursor='zoom-in';sim.addEventListener('click',()=>lbList([si2],0))}}
+  else if(!(p.secImg&&p.secImg[j]===false)){const sim=X(j).querySelector('.ph'),si2=(p.secImg&&p.secImg[j])||(imgs.length?imgs[j%imgs.length]:null)||[null,''];if(si2[0])sim.classList.add('rv');paint(sim,si2[0],'imagen');if(!si2[0])sim.style.background='var(--ph)';else{sim.style.cursor='zoom-in';sim.addEventListener('click',()=>lbList([si2],0))}}
   b.addEventListener('click',()=>{const x=X(j),was=x.classList.contains('on');acc.querySelectorAll('.tx').forEach(e=>e.classList.remove('on'));acc.querySelectorAll('.pl').forEach(q=>q.textContent='+');if(!was){x.classList.add('on');b.querySelector('.pl').textContent='−'}})});
  const nx=$('nextp');if(i===PR.length-1){nx.textContent='volver al inicio ↑';nx.href='#proyectos'}else{nx.href='#p'+pad(i+1);nx.addEventListener('click',e=>{e.preventDefault();goProject(i+1)})}
  $('prev').addEventListener('click',()=>mv(V,-1));$('next').addEventListener('click',()=>mv(V,1));

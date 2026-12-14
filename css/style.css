@@ -67,6 +67,7 @@ header nav a:hover,a.u:hover{text-decoration:underline;text-underline-offset:3px
 .tx .in{display:grid;grid-template-columns:44px minmax(0,1fr) 150px;gap:14px;padding:2px 0 12px}
 .sbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:10px}.sbar .ph{aspect-ratio:4/3;background:#fff;border:0}
 .tx p{margin:0 0 8px;font-size:14px;line-height:1.55;color:#333}
+#pfrase,.tx p{text-wrap:pretty}
 .strip{display:flex;align-items:center;gap:2px}
 .cv{width:22px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;background:none;border:0;flex:0 0 18px;padding:0}
 .cv i{display:block;width:9px;height:9px;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
