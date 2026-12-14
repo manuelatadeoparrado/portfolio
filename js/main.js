@@ -11,7 +11,7 @@ const SEEN={};let RQ=[],RB=false;
 function rvRun(){if(!RQ.length){RB=false;return}RB=true;const T=el=>Math.round(el.getBoundingClientRect().top/12);RQ.sort((a,b)=>T(a)-T(b));const t0=T(RQ[0]);const row=RQ.filter(el=>T(el)===t0);RQ=RQ.filter(el=>T(el)!==t0);let n=row.length,ok=0;const done=()=>{if(ok)return;ok=1;row.forEach(el=>{const v=el.closest('.vp');(v?v.querySelectorAll('.rv'):[el]).forEach(x=>{x.classList.add('vis');if(x.dataset.bg){SEEN[x.dataset.bg]=1;apply(x)}RV&&RV.unobserve(x);RQ=RQ.filter(y=>y!==x)})});setTimeout(rvRun,380)};row.forEach(el=>{const u=el.dataset.bg;if(u)ld(u,()=>{if(--n<=0)done()});else if(--n<=0)done()});setTimeout(done,2500)}
 const RV='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;RV.unobserve(e.target);RQ.push(e.target);if(!RB){RB=true;setTimeout(rvRun,350)}}),{threshold:.2}):null;
 function reveal(el){el.classList.add('vis')}
-function paint(el,src,label,small){if(src){const u=small?sm(src):md(src);el.textContent='';const had=!!el.dataset.bg;el.dataset.bg=u;const rv=el.classList.contains('rv');if(!had&&!rv){el.style.background='var(--ld)'}if(rv&&!had)el.style.background='transparent';if(rv&&!el.classList.contains('vis'))reveal(el);if(LZ&&!el.dataset.seen)LZ.observe(el);else apply(el)}else{delete el.dataset.bg;el.style.background='';el.textContent=label||''}}
+function paint(el,src,label,small){if(src){const u=small?sm(src):md(src);el.textContent='';const had=!!el.dataset.bg;el.dataset.bg=u;const rv=el.classList.contains('rv');if(!had&&!rv){el.style.background='var(--ld)'}if(rv&&!had)el.style.background='transparent';if(rv&&!el.classList.contains('vis'))reveal(el);apply(el)}else{delete el.dataset.bg;el.style.background='';el.textContent=label||''}}
 function showBig(src,label,cap,count){paint(document.getElementById('bimg'),src,label);document.getElementById('bcap').textContent=cap;document.getElementById('bn').textContent=count||'';big.classList.add('on')}
 function hideBig(){big.classList.remove('on')}
 function zoomable(el,src,label,cap,count){el.classList.add('zoom');el.addEventListener('mouseenter',()=>{flo.classList.remove('on');showBig(src,label,cap,count)});el.addEventListener('mouseleave',hideBig)}
@@ -35,9 +35,9 @@ slides.innerHTML=SEQ.map(()=>'<div class="ph"></div>').join('');
 slides.querySelectorAll('.ph').forEach((el,j)=>{const q=SEQ[j];if(q.src){el.dataset.bg=md(q.src);el.dataset.seen='1';el.style.background='var(--ld)'}else{el.textContent='imagen '+PR[q.i].n;el.style.background='var(--ph)'}});
 const loop=SEQ.map((q,j)=>j).filter(j=>!SEQ[j].hover);
 let si=0,pos=0,stimer=null,spaused=false;
-function showSlideAt(j){si=SEQ[j].i;const E=slides.querySelectorAll('.ph');apply(E[j]);const nx=E[(j+1)%E.length];if(nx&&nx.dataset.bg)ld(nx.dataset.bg,()=>{});E.forEach((el,x)=>el.classList.toggle('on',x===j));scap.textContent=code(si)+' · '+PR[si].n;snum.textContent=pad(si)+' / 0'+PR.length}
+function showSlideAt(j){si=SEQ[j].i;const E=slides.querySelectorAll('.ph');apply(E[j]);const nx=E[(j+1)%E.length];if(nx&&nx.dataset.bg)ld(nx.dataset.bg,()=>{});E.forEach((el,x)=>el.classList.toggle('on',x===j));scap.innerHTML=code(si)+' · <span class="cap"></span>';scap.querySelector('.cap').textContent=PR[si].n;snum.textContent=pad(si)+' / 0'+PR.length}
 function showSlide(i){const j=SEQ.findIndex(q=>q.i===i);if(j>=0)showSlideAt(j)}
-function startShow(){clearInterval(stimer);if(matchMedia('(prefers-reduced-motion:reduce)').matches||loop.length<2)return;stimer=setInterval(()=>{if(!spaused){pos=(pos+1)%loop.length;showSlideAt(loop[pos])}},3200)}
+function startShow(){clearInterval(stimer);return;if(matchMedia('(prefers-reduced-motion:reduce)').matches||loop.length<2)return;stimer=setInterval(()=>{if(!spaused){pos=(pos+1)%loop.length;showSlideAt(loop[pos])}},3200)}
 showSlideAt(loop.length?loop[0]:0);startShow();
 document.getElementById('show').addEventListener('click',()=>goProject(si));
 
@@ -65,10 +65,10 @@ function build(i){const p=PR[i],root=TPL.cloneNode(true);root.id='p'+pad(i);HOST
  $('pyear').textContent=p.anio;$('pplace').textContent=p.sitio||p.lugar;
  const F=[['nº',pad(i)],['proyecto',p.n],['tipología',p.tipo],['lugar',p.sitio||p.lugar],['año',p.anio],['estado',p.estado||'académico']],F2=[['equipo',p.equipo||'—'],['herramientas',p.herr||'—']];
  const fill=(id,rows)=>{const el=$(id);el.innerHTML=rows.map(()=>'<span class="l"></span><span></span>').join('');rows.forEach((r,j)=>{el.children[j*2].textContent=r[0];el.children[j*2+1].textContent=r[1]})};
- fill('ficha',F);fill('ficha2',F2);
- $('pfrase').textContent=p.frase||'dos o tres frases cortas sobre el proyecto.';
+ fill('ficha',F);fill('ficha2',F2);$('ficha').children[3].classList.add('cap');
+ $('pfrase').textContent=p.frase||'dos o tres frases cortas sobre el proyecto.';{const sb=$('acc').previousElementSibling;if(sb)sb.style.display=(p.sec&&!p.sec.length)?'none':''}
  const imgs=p.img||ph(6);strip($('thumbs'),imgs,'imagen');
- const pl=p.planos||ph(6),mq=p.maq||ph(10);strip($('plans'),pl,'plano');strip(V.tr,mq,'maqueta');
+ const pl=p.planos||ph(6),mq=p.maq||ph(10);strip($('plans'),pl,'plano');strip(V.tr,mq,'maqueta');$('plans').closest('.blk').style.display=pl.length?'':'none';V.tr.closest('.blk').style.display=mq.length?'':'none';
  const rn=p.ren||null;$('renblk').style.display=rn?'':'none';if(rn)strip($('rens'),rn,'render');
  [['thumbs',imgs],['plans',pl],['tr',mq],['rens',rn||[]]].forEach(([id,L])=>$(id).querySelectorAll('.ph').forEach((t,j)=>{t.style.cursor='pointer';t.style.outlineOffset='-1px';t.addEventListener('click',()=>show(V,L,j,id))}));
  const noImg=p.img&&!p.img.length;$('thumbs').closest('.blk').style.display=noImg?'none':'';if(noImg&&rn)show(V,rn,0,'rens');else show(V,imgs,0,'thumbs');
@@ -109,7 +109,7 @@ function tick(){clk.textContent='bcn '+new Date().toLocaleTimeString('es-ES',{ti
 tick();setInterval(tick,1000);
 const ddm=document.getElementById('ddm');
 if(ddm){ddm.innerHTML=PR.map(()=>'<a href="#proyecto"><span></span><span></span></a>').join('');
- ddm.querySelectorAll('a').forEach((a,i)=>{a.children[0].textContent=pad(i);a.children[1].textContent=PR[i].n;a.addEventListener('click',e=>{e.preventDefault();a.blur();goProject(i)})})}
+ ddm.querySelectorAll('a').forEach((a,i)=>{a.children[0].textContent=pad(i);a.children[1].textContent=PR[i].n;a.children[1].classList.add('cap');a.addEventListener('click',e=>{e.preventDefault();a.blur();goProject(i)})})}
 }
 
 {const intro=document.getElementById('intro');let seen=false;try{seen=sessionStorage.getItem('mnu-intro')==='1'}catch(e){}
