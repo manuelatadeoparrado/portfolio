@@ -68,7 +68,7 @@ const PR=[
   slide:'mnu-006/n/mnu-006_axo_propia.jpg',
   slides:['mnu-006/n/mnu-006_axo_propia.jpg','mnu-006/n/mnu-006_axo_grupo.jpg'],
   hero:['mnu-006/n/mnu-006_axo_propia.jpg','axonometría'],
-  img:[['mnu-006/n/mnu-006_vol_01.jpg','axonometría caballera · simplificación del volumen']],
+  img:[['mnu-006/n/mnu-006_vol_01.jpg','axonometría caballera · simplificación del volumen'],['mnu-006/n/mnu-006_vol_02.jpg','axonometría caballera · simplificación del volumen']],
   planos:[['mnu-006/n/mnu-006_axo_propia.jpg','la mía'],['mnu-006/n/mnu-006_axo_grupo.jpg','del resto del grupo']],
   maq:[],
   secImg:[false,false,false],
