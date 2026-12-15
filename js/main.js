@@ -65,7 +65,7 @@ function build(i){const p=PR[i],root=TPL.cloneNode(true);root.id='p'+pad(i);HOST
  $('pyear').textContent=p.anio;$('pplace').textContent=p.sitio||p.lugar;
  const F=[['nº',pad(i)],['proyecto',p.n],['tipología',p.tipo],['lugar',p.sitio||p.lugar],['año',p.anio],['estado',p.estado||'académico']],F2=[['equipo',p.equipo||'—'],['herramientas',p.herr||'—']];
  const fill=(id,rows)=>{const el=$(id);el.innerHTML=rows.map(()=>'<span class="l"></span><span></span>').join('');rows.forEach((r,j)=>{el.children[j*2].textContent=r[0];el.children[j*2+1].textContent=r[1]})};
- fill('ficha',F);fill('ficha2',F2);$('ficha').children[3].classList.add('cap');
+ fill('ficha',F);fill('ficha2',F2);$('ficha').children[3].classList.add('cap');$('ficha').children[7].classList.add('cap');$('ficha2').children[1].classList.add('cap');
  $('pfrase').textContent=p.frase||'dos o tres frases cortas sobre el proyecto.';{const sb=$('acc').previousElementSibling;if(sb)sb.style.display=(p.sec&&!p.sec.length)?'none':''}
  const imgs=p.img||ph(6);strip($('thumbs'),imgs,'imagen');
  const pl=p.planos||ph(6),mq=p.maq||ph(10);strip($('plans'),pl,'plano');strip(V.tr,mq,'maqueta');$('plans').closest('.blk').style.display=pl.length?'':'none';V.tr.closest('.blk').style.display=mq.length?'':'none';
@@ -102,8 +102,7 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==
 addEventListener('resize',()=>VIEWS.forEach(V=>mv(V,0)));
 PR.forEach((p,i)=>build(i));
 
-zoomable(document.getElementById('me'),null,'foto','foto','');
-document.getElementById('mail').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('tu@email.com')}catch(e){}const o=document.getElementById('ok');o.textContent='copiado ✓';setTimeout(()=>o.textContent='',1200)});
+document.getElementById('mail').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('mtadeo@elisava.net')}catch(e){}const o=document.getElementById('ok');o.textContent='copiado ✓';setTimeout(()=>o.textContent='',1200)});
 const clk=document.getElementById('clk');
 function tick(){clk.textContent='bcn '+new Date().toLocaleTimeString('es-ES',{timeZone:'Europe/Madrid',hour12:false})}
 tick();setInterval(tick,1000);
