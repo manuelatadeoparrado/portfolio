@@ -51,6 +51,8 @@ header nav a:hover,a.u:hover{text-decoration:underline;text-underline-offset:3px
 #big{position:fixed;top:72px;right:var(--m);width:min(460px,32vw,calc(100vw - var(--w) - 6*var(--m)));background:#fff;border:.5px solid var(--ink);padding:6px;z-index:30;opacity:0;transform:scale(.98);transform-origin:top right;transition:opacity .25s,transform .25s;pointer-events:none}
 #big.on{opacity:1;transform:none}
 #big .ph{aspect-ratio:4/3;font-size:11px}
+#flo{position:fixed;pointer-events:none;width:170px;aspect-ratio:4/3;z-index:30;border:0;opacity:0;transition:opacity .2s;background-color:transparent!important}
+#flo.on{opacity:1}
 .title{font-size:30px;letter-spacing:-0.02em;margin:0;font-weight:400}
 .g{display:grid;grid-template-columns:110px minmax(0,1fr);row-gap:3px;padding-top:6px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
@@ -87,7 +89,7 @@ header nav a:hover,a.u:hover{text-decoration:underline;text-underline-offset:3px
  .tr .ph{flex-basis:calc((100% - 15px)/4)}
  .note{display:none}
 }
-@media(hover:none){#big{display:none}}
+@media(hover:none){#flo,#big{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 #intro{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:opacity .5s ease .1s}
@@ -124,4 +126,4 @@ header nav a:hover,a.u:hover{text-decoration:underline;text-underline-offset:3px
 @media(max-width:600px){#clk{display:none}nav a,nav .dd>a{white-space:nowrap}#lang{gap:8px;margin-left:0}}
 
 /* fotos quietas: sin fundidos ni apariciones */
-.ph,.slides .ph,.hero .ph,#big,.tr{transition:none!important;animation:none!important}#big{transform:none!important}
+.ph,.slides .ph,.hero .ph,#flo,#big,.tr{transition:none!important;animation:none!important}#big{transform:none!important}

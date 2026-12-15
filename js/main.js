@@ -1,7 +1,7 @@
 {
 const pad=i=>String(i+1).padStart(2,'0'),code=i=>'mnu—0'+pad(i);
 const SEC=['idea','lugar','proceso','materialidad'];
-const big=document.getElementById('big');
+const big=document.getElementById('big'),flo=document.getElementById('flo');
 const LOADED={};function ld(u,cb){if(LOADED[u])return cb();const im=new Image();let d=0;const f=()=>{if(d)return;d=1;LOADED[u]=1;cb()};im.onload=f;im.onerror=f;im.src=u}
 const sm=s=>s&&/^mnu-\d{3}\//.test(s)?s.replace('/n/','/s/'):s;
 const MOB=innerWidth<760;const md=s=>s;
@@ -19,9 +19,10 @@ function zoomable(el,src,label,cap,count){el.classList.add('zoom');el.addEventLi
 const list=document.getElementById('list');
 list.innerHTML=PR.map((p,i)=>`<div class="row" data-i="${i}"><span class="m">${pad(i)}</span><span class="nm"></span><span class="m t3"></span><span class="m t4"></span><span class="m a"></span></div>`).join('');
 list.querySelectorAll('.row').forEach((r,i)=>{const p=PR[i],c=r.children;c[1].textContent=p.n;c[2].textContent=p.tipo;c[3].textContent=p.lugar;c[3].classList.add('cap');c[4].textContent=p.anio;
- r.addEventListener('mouseenter',()=>{spaused=true;showSlide(i)});
- r.addEventListener('mouseleave',()=>{spaused=false;if(loop.length)showSlideAt(loop[pos]);startShow()});
- r.addEventListener('click',()=>goProject(i))});
+ r.addEventListener('mouseenter',()=>{const fs=p.slide||(p.img&&p.img[0]&&p.img[0][0]);paint(flo,fs,'imagen',1);if(fs){const q=new Image();q.onload=()=>{flo.style.aspectRatio=q.naturalWidth+'/'+q.naturalHeight};q.src=sm(fs)}else flo.style.aspectRatio='';flo.classList.add('on')});
+ r.addEventListener('mouseleave',()=>flo.classList.remove('on'));
+ r.addEventListener('click',()=>{flo.classList.remove('on');goProject(i)})});
+document.addEventListener('mousemove',e=>{flo.style.left=Math.min(e.clientX+20,innerWidth-190)+'px';flo.style.top=Math.max(e.clientY-140,50)+'px'});
 
 const slides=document.getElementById('slides'),scap=document.getElementById('scap'),snum=document.getElementById('snum');
 // pase: una imagen de cada proyecto por vuelta; en cada vuelta, otra imagen del mismo proyecto
