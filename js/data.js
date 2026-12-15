@@ -56,7 +56,7 @@ const PR=[
   slide:'mnu-005/n/mnu-005_01.jpg',
   slides:['mnu-005/n/mnu-005_01.jpg','mnu-005/n/mnu-005_plano_02.jpg','mnu-005/n/mnu-005_r05.jpg'],
   hero:['mnu-005/n/mnu-005_01.jpg','perspectiva'],
-  img:[['mnu-005/n/mnu-005_01.jpg','perspectiva'],['mnu-005/n/mnu-005_boceto_01.jpg','levantamiento a mano']],
+  img:[['mnu-005/n/mnu-005_01.jpg','perspectiva']],
   planos:[['mnu-005/n/mnu-005_plano_01.jpg','estado actual · planta y secciones · 1:50'],['mnu-005/n/mnu-005_plano_02.jpg','propuesta · planta y secciones · 1:50']],
   maq:[],
   ren:[['mnu-005/n/mnu-005_r05.jpg','render'],['mnu-005/n/mnu-005_r01.jpg','render'],['mnu-005/n/mnu-005_r03.jpg','render'],['mnu-005/n/mnu-005_r02.jpg','render'],['mnu-005/n/mnu-005_r04.jpg','render'],['mnu-005/n/mnu-005_r07.jpg','render · ia'],['mnu-005/n/mnu-005_r08.jpg','render · ia'],['mnu-005/n/mnu-005_r09.jpg','render · ia'],['mnu-005/n/mnu-005_r10.jpg','render · ia'],['mnu-005/n/mnu-005_r06.jpg','render']],
@@ -71,6 +71,6 @@ const PR=[
   img:[['mnu-006/n/mnu-006_vol_01.jpg','axonometría caballera · simplificación del volumen']],
   planos:[['mnu-006/n/mnu-006_axo_propia.jpg','la mía'],['mnu-006/n/mnu-006_axo_grupo.jpg','del resto del grupo']],
   maq:[],
-  secImg:[['mnu-006/n/mnu-006_axo_grupo.jpg','axonometrías del grupo'],null,null],
-  sec:[['idea','Análisis en grupo de la Yano House (1973-75) de Arata Isozaki, en Kawasaki: "la casa dentro de la casa". Dos volúmenes abovedados semicirculares y enfrentados, que se cruzan generando un flujo continuo. En la cúpula superior: dormitorio, baño y estudio. En el muro curvado: comedor y sala de estar. En planta baja: cocina y almacenaje.'],['proceso','Entre las cuatro dibujamos sus axonometrías en AutoCAD a 1:100, repartiéndonos una vista cada una. La mía es la del interior, con la planta y los huecos.'],['materialidad','Hormigón armado y acabados sencillos que dejan hablar a la geometría. Los grandes huecos generan un juego de luz y sombra constante, y la casa se adapta al terreno inclinado para fundirse con el paisaje. Isozaki, Premio Pritzker 2019, exploraba así nuevas tipologías residenciales en los años 70.']]}];
+  secImg:[false,false,false],
+  sec:[['idea','Análisis en grupo de la Yano House (1973-75) de Arata Isozaki, en Kawasaki: "la casa dentro de la casa". Dos volúmenes abovedados semicirculares y enfrentados, que se cruzan generando un flujo continuo. En la cúpula superior: dormitorio, baño y estudio. En el muro curvado: comedor y sala de estar. En planta baja: cocina y almacenaje.\n\nInformación y documentación gráfica de referencia: figs. 135–139, pp. 172 y 174–175.'],['proceso','Entre las cuatro dibujamos sus axonometrías en AutoCAD a 1:100, repartiéndonos una vista cada una. La mía es la del interior, con la planta y los huecos.'],['materialidad','Hormigón armado y acabados sencillos que dejan hablar a la geometría. Los grandes huecos generan un juego de luz y sombra constante, y la casa se adapta al terreno inclinado para fundirse con el paisaje. Isozaki, Premio Pritzker 2019, exploraba así nuevas tipologías residenciales en los años 70.']]}];
 // DATA END
